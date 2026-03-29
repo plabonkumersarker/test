@@ -1,0 +1,975 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Used Laptop Buying Guide 2026</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap');
+
+  :root {
+    --bg:          #F7F6F3;
+    --surface:     #FFFFFF;
+    --surface2:    #F0EEE9;
+    --border:      #E2DDD6;
+    --text:        #18181B;
+    --muted:       #71717A;
+    --accent:      #2563EB;
+    --accent-lt:   #EFF6FF;
+    --accent-dim:  #BFDBFE;
+    --pass:        #15803D;
+    --pass-bg:     #F0FDF4;
+    --pass-border: #86EFAC;
+    --avoid:       #B91C1C;
+    --avoid-bg:    #FFF1F2;
+    --avoid-border:#FECACA;
+    --warn:        #B45309;
+    --warn-bg:     #FFFBEB;
+    --warn-border: #FDE68A;
+    --mono-bg:     #18181B;
+    --mono-text:   #E4E4E7;
+    --r:           10px;
+    --shadow:      0 1px 3px rgba(0,0,0,.07), 0 1px 2px rgba(0,0,0,.05);
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    font-size: 15px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* HEADER */
+  .header {
+    background: var(--text);
+    padding: 44px 20px 38px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .header::after {
+    content: '';
+    position: absolute; inset: 0;
+    background: radial-gradient(ellipse 70% 60% at 50% 120%, rgba(37,99,235,.35) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  .header-tag {
+    display: inline-block;
+    border: 1px solid rgba(255,255,255,.2);
+    color: rgba(255,255,255,.7);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    padding: 4px 12px;
+    border-radius: 100px;
+    margin-bottom: 16px;
+    position: relative; z-index: 1;
+  }
+  .header h1 {
+    font-family: 'Syne', sans-serif;
+    font-size: clamp(24px, 6vw, 42px);
+    font-weight: 800;
+    color: #fff;
+    letter-spacing: -1px;
+    line-height: 1.1;
+    position: relative; z-index: 1;
+    margin-bottom: 10px;
+  }
+  .header p {
+    color: rgba(255,255,255,.5);
+    font-size: 14px;
+    font-weight: 400;
+    position: relative; z-index: 1;
+    max-width: 440px;
+    margin: 0 auto;
+  }
+
+  /* LAYOUT */
+  .page {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 28px 16px 72px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  /* CARD */
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--r);
+    padding: 26px 22px;
+    box-shadow: var(--shadow);
+    animation: rise .45s ease both;
+  }
+  .card:nth-child(1){animation-delay:.04s}
+  .card:nth-child(2){animation-delay:.08s}
+  .card:nth-child(3){animation-delay:.12s}
+  .card:nth-child(4){animation-delay:.16s}
+  .card:nth-child(5){animation-delay:.20s}
+  .card:nth-child(6){animation-delay:.24s}
+  .card:nth-child(7){animation-delay:.28s}
+  .card:nth-child(8){animation-delay:.32s}
+  @keyframes rise {
+    from { opacity:0; transform:translateY(14px); }
+    to   { opacity:1; transform:translateY(0); }
+  }
+
+  /* CARD TITLE */
+  .card-title {
+    font-family: 'Syne', sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding-bottom: 14px;
+    margin-bottom: 18px;
+    border-bottom: 1.5px solid var(--border);
+  }
+  .card-title .icon { font-size: 22px; flex-shrink:0; }
+  .card-title .meta {
+    margin-left: auto;
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+    color: var(--muted);
+    white-space: nowrap;
+  }
+
+  /* INTRO BANNER */
+  .intro-banner {
+    background: var(--accent-lt);
+    border: 1.5px solid var(--accent-dim);
+    border-radius: var(--r);
+    padding: 16px 18px;
+    font-size: 13.5px;
+    color: #1e3a8a;
+    line-height: 1.7;
+  }
+  .intro-banner strong { color: var(--accent); }
+
+  /* STEPS */
+  .steps { display: flex; flex-direction: column; gap: 0; }
+  .step {
+    padding: 18px 0;
+    border-bottom: 1px solid var(--border);
+  }
+  .step:last-child { border-bottom: none; padding-bottom: 0; }
+  .step:first-child { padding-top: 0; }
+  .step-head {
+    display: flex;
+    align-items: flex-start;
+    gap: 11px;
+    margin-bottom: 9px;
+  }
+  .step-num {
+    background: var(--text);
+    color: #fff;
+    font-family: 'Syne', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    min-width: 22px;
+    height: 22px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+  .step-head h4 {
+    font-size: 14.5px;
+    font-weight: 600;
+    line-height: 1.4;
+  }
+  .step-head h4 small {
+    font-weight: 400;
+    color: var(--muted);
+    font-size: 13px;
+  }
+  .step-body {
+    padding-left: 33px;
+    font-size: 13.5px;
+    color: #3f3f46;
+  }
+  .step-body ul { padding-left: 16px; margin-top: 5px; }
+  .step-body li { line-height: 1.75; }
+  .step-body p { margin-top: 5px; }
+  .step-note {
+    margin-top: 8px;
+    font-size: 12.5px;
+    color: var(--muted);
+    font-style: italic;
+  }
+
+  /* TAGS */
+  .tag {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 2px 8px;
+    border-radius: 4px;
+    letter-spacing: .2px;
+    vertical-align: middle;
+    margin-left: 5px;
+  }
+  .tag-blue   { background: var(--accent-lt); color: var(--accent); }
+  .tag-green  { background: var(--pass-bg); color: var(--pass); }
+  .tag-red    { background: var(--avoid-bg); color: var(--avoid); }
+  .tag-yellow { background: var(--warn-bg); color: var(--warn); }
+
+  /* CODE BLOCKS */
+  .code-wrap { position: relative; margin: 8px 0; }
+  .code-line {
+    display: block;
+    background: var(--mono-bg);
+    color: var(--mono-text);
+    font-family: 'Courier New', monospace;
+    font-size: 13px;
+    padding: 12px 80px 12px 16px;
+    border-radius: 7px;
+    white-space: pre;
+    overflow-x: auto;
+    line-height: 1.5;
+  }
+  .cp-btn {
+    position: absolute;
+    top: 50%;
+    right: 9px;
+    transform: translateY(-50%);
+    background: rgba(255,255,255,.1);
+    color: rgba(255,255,255,.8);
+    border: 1px solid rgba(255,255,255,.18);
+    border-radius: 5px;
+    padding: 4px 10px;
+    font-size: 11px;
+    font-weight: 600;
+    font-family: 'Inter', sans-serif;
+    cursor: pointer;
+    transition: background .18s;
+    white-space: nowrap;
+  }
+  .cp-btn:hover { background: rgba(255,255,255,.2); }
+  .cp-btn.ok { background: #15803d; border-color: #15803d; color: #fff; }
+
+  /* BATTERY TABLE */
+  .bat-table { width: 100%; border-collapse: collapse; margin-top: 8px; border-radius: 8px; overflow: hidden; }
+  .bat-table th {
+    text-align: left;
+    font-size: 11.5px;
+    font-weight: 600;
+    color: var(--muted);
+    letter-spacing: .8px;
+    text-transform: uppercase;
+    padding: 7px 11px;
+    background: var(--surface2);
+    border-bottom: 1.5px solid var(--border);
+  }
+  .bat-table td {
+    padding: 10px 11px;
+    font-size: 13.5px;
+    border-bottom: 1px solid var(--border);
+    vertical-align: middle;
+  }
+  .bat-table tr:last-child td { border-bottom: none; }
+
+  /* PASS / AVOID */
+  .verdict-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  @media(max-width:520px){ .verdict-grid { grid-template-columns: 1fr; } }
+  .verdict-card { border-radius: 8px; padding: 15px 16px; }
+  .verdict-card.pass  { background: var(--pass-bg);  border: 1.5px solid var(--pass-border); }
+  .verdict-card.avoid { background: var(--avoid-bg); border: 1.5px solid var(--avoid-border); }
+  .verdict-card h4 {
+    font-family: 'Syne', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 9px;
+  }
+  .verdict-card.pass h4  { color: var(--pass); }
+  .verdict-card.avoid h4 { color: var(--avoid); }
+  .verdict-card ul { padding-left: 16px; }
+  .verdict-card li { font-size: 13px; line-height: 1.8; color: #374151; }
+
+  /* ONLINE TOOLS */
+  .tool-section-label {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin: 16px 0 8px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid var(--border);
+  }
+  .tool-list { display: flex; flex-direction: column; gap: 9px; }
+  .tool-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: var(--surface2);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    padding: 12px 14px;
+    transition: border-color .15s;
+  }
+  .tool-row:hover { border-color: var(--accent-dim); }
+  .tool-icon { font-size: 22px; flex-shrink: 0; }
+  .tool-info { flex: 1; min-width: 0; }
+  .tool-name { font-weight: 600; font-size: 14px; }
+  .tool-desc { font-size: 12.5px; color: var(--muted); margin-top: 2px; line-height: 1.5; }
+  .tool-url  { font-size: 11px; color: var(--accent); margin-top: 3px; font-family: 'Courier New', monospace; }
+  .open-btn {
+    background: var(--accent);
+    color: #fff;
+    border: none;
+    border-radius: 7px;
+    padding: 8px 16px;
+    font-size: 13px;
+    font-weight: 600;
+    font-family: 'Inter', sans-serif;
+    cursor: pointer;
+    white-space: nowrap;
+    flex-shrink: 0;
+    transition: background .15s, transform .1s;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+  .open-btn:hover { background: #1d4ed8; }
+  .open-btn:active { transform: scale(.96); }
+
+  .limit-box {
+    background: var(--avoid-bg);
+    border: 1px solid var(--avoid-border);
+    border-radius: 8px;
+    padding: 13px 15px;
+    font-size: 13px;
+    color: #7f1d1d;
+    margin-top: 16px;
+    line-height: 1.7;
+  }
+  .limit-box code {
+    background: #fee2e2;
+    padding: 1px 5px;
+    border-radius: 3px;
+    font-family: 'Courier New', monospace;
+    font-size: 12px;
+  }
+
+  /* SPEC GRID */
+  .spec-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(138px,1fr));
+    gap: 10px;
+    margin-top: 4px;
+  }
+  .spec-tile {
+    background: var(--accent-lt);
+    border: 1px solid var(--accent-dim);
+    border-radius: 9px;
+    padding: 14px 12px;
+    text-align: center;
+  }
+  .spec-tile .s-icon { font-size: 24px; display: block; margin-bottom: 5px; }
+  .spec-tile .s-val { font-family: 'Syne', sans-serif; font-size: 14px; font-weight: 700; color: var(--accent); }
+  .spec-tile .s-lbl { font-size: 11px; color: var(--muted); margin-top: 2px; }
+
+  /* NEGOTIATION */
+  .nego-box {
+    background: var(--warn-bg);
+    border: 1.5px solid var(--warn-border);
+    border-radius: 8px;
+    padding: 15px 17px;
+    font-size: 13.5px;
+    color: #78350f;
+    line-height: 1.8;
+    margin-top: 4px;
+  }
+  .nego-box strong { color: var(--warn); }
+
+  /* WHATSAPP */
+  .wa-box {
+    background: #f0fdf4;
+    border: 1.5px solid #86efac;
+    border-radius: 8px;
+    padding: 16px;
+    position: relative;
+    margin-top: 6px;
+  }
+  .wa-box pre {
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    white-space: pre-wrap;
+    word-break: break-word;
+    line-height: 1.8;
+    color: #166534;
+    padding-right: 70px;
+  }
+  .wa-cp {
+    position: absolute;
+    top: 10px; right: 10px;
+    background: #16a34a;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 5px 12px;
+    font-size: 11.5px;
+    font-weight: 600;
+    font-family: 'Inter', sans-serif;
+    cursor: pointer;
+    transition: background .15s;
+  }
+  .wa-cp:hover { background: #15803d; }
+  .wa-cp.ok { background: #0f4c28; }
+
+  /* CHECKLIST */
+  .checklist-box {
+    background: var(--mono-bg);
+    border-radius: 9px;
+    padding: 18px 18px 18px 20px;
+    position: relative;
+    margin-top: 6px;
+  }
+  .checklist-box pre {
+    font-family: 'Courier New', monospace;
+    font-size: 13px;
+    color: var(--mono-text);
+    white-space: pre-wrap;
+    word-break: break-word;
+    line-height: 1.9;
+    padding-right: 70px;
+  }
+  .cl-cp { position: absolute; top: 10px; right: 10px; }
+
+  /* FOOTER */
+  .footer {
+    text-align: center;
+    font-size: 12px;
+    color: var(--muted);
+    padding-top: 12px;
+    border-top: 1px solid var(--border);
+  }
+
+  /* MOBILE */
+  @media(max-width:500px){
+    .card { padding: 18px 14px; }
+    .open-btn { padding: 7px 11px; font-size: 12px; }
+    .tool-url { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<header class="header">
+  <div class="header-tag">Field Guide · 2026</div>
+  <h1>💻 Used Laptop<br>Buying Guide</h1>
+  <p>5-minute shop test · pass/avoid rules · verified online tools · printable checklist</p>
+</header>
+
+<div class="page">
+
+  <!-- INTRO -->
+  <div class="intro-banner">
+    <strong>Used laptops are a minefield.</strong> Sellers hide battery failures. Screens look fine until fullscreen. SSDs are days from dying. This guide gives you a fast, repeatable system to inspect <em>any</em> used laptop in under 10 minutes — with free browser tools, no installs, no guessing.
+  </div>
+
+  <!-- 5-MINUTE TEST -->
+  <div class="card">
+    <div class="card-title">
+      <span class="icon">🔍</span>
+      The 5-Minute Physical Test
+      <span class="meta">Catches 80–90% of bad deals</span>
+    </div>
+
+    <div class="steps">
+
+      <div class="step">
+        <div class="step-head">
+          <span class="step-num">1</span>
+          <h4>Battery Health <span class="tag tag-red">Most Important</span></h4>
+        </div>
+        <div class="step-body">
+          <p>Open Command Prompt (Win+R → type cmd → Enter) and run:</p>
+          <div class="code-wrap">
+            <code class="code-line">powercfg /batteryreport</code>
+            <button class="cp-btn" onclick="cp(this,'powercfg /batteryreport')">Copy</button>
+          </div>
+          <p style="margin-top:10px;">Open the generated HTML file. Compare <strong>Design Capacity</strong> vs <strong>Full Charge Capacity</strong>:</p>
+          <table class="bat-table">
+            <thead><tr><th>Battery Health</th><th>What to do</th></tr></thead>
+            <tbody>
+              <tr><td><span class="tag tag-green">80%+</span></td><td>Good — buy confidently</td></tr>
+              <tr><td><span class="tag tag-yellow">65–80%</span></td><td>Acceptable — small discount is fair</td></tr>
+              <tr><td><span class="tag tag-red">50–65%</span></td><td>Weak — negotiate hard or walk away</td></tr>
+              <tr><td><span class="tag tag-red">Below 50%</span></td><td>Avoid unless the price is very low</td></tr>
+            </tbody>
+          </table>
+          <p class="step-note">💡 Battery is the most common hidden defect. A replacement typically costs $30–60 on top of the laptop price. Always check this first.</p>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-head">
+          <span class="step-num">2</span>
+          <h4>Screen Quality <small> — 60 seconds</small></h4>
+        </div>
+        <div class="step-body">
+          <p>Open a plain white browser tab and scan every corner. Also use the dead pixel tool below. Look for:</p>
+          <ul>
+            <li>Dead or stuck pixels — tiny dots that don't change with the background color</li>
+            <li>Yellow tint or uneven brightness (backlight bleed at edges)</li>
+            <li>Flickering — especially when you tilt the lid</li>
+            <li>Visible lines, dark patches, or blotches</li>
+          </ul>
+          <p class="step-note">Always target a <strong>1920×1080 (FHD) IPS panel</strong>. Avoid 1366×768 HD screens — they look noticeably worse and feel cramped within weeks.</p>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-head">
+          <span class="step-num">3</span>
+          <h4>SSD Health <span class="tag tag-red">Critical</span></h4>
+        </div>
+        <div class="step-body">
+          <p>Ask the seller to open <strong>CrystalDiskInfo</strong> (free, portable — no install needed):</p>
+          <ul>
+            <li><span class="tag tag-green">Good</span> — safe to buy</li>
+            <li><span class="tag tag-yellow">Caution</span> — negotiate down, plan to replace the SSD soon</li>
+            <li><span class="tag tag-red">Bad</span> — walk away</li>
+          </ul>
+          <p style="margin-top:7px;">Also note the <strong>Power-On Hours</strong>. Very high hours (10,000+) means heavy use, even if health still shows Good.</p>
+          <p class="step-note">⚠️ If the seller refuses to open this app, that is a red flag. SSDs with bad health fail without warning and take all your data with them.</p>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-head">
+          <span class="step-num">4</span>
+          <h4>Verify Real Specs <span class="tag tag-red">Never trust seller text</span></h4>
+        </div>
+        <div class="step-body">
+          <p>Run both commands and cross-check what the seller claimed:</p>
+          <div class="code-wrap">
+            <code class="code-line">Win + R  →  msinfo32</code>
+            <button class="cp-btn" onclick="cp(this,'msinfo32')">Copy</button>
+          </div>
+          <div class="code-wrap" style="margin-top:6px;">
+            <code class="code-line">Win + R  →  dxdiag</code>
+            <button class="cp-btn" onclick="cp(this,'dxdiag')">Copy</button>
+          </div>
+          <p style="margin-top:9px;">Confirm: exact CPU model · RAM amount · SSD size · display resolution · Windows activation status · BIOS serial number</p>
+          <p class="step-note">Mismatched specs are extremely common. A listed "i7" often turns out to be an i5. "512GB SSD" may be 256GB. Verify every claim before agreeing on price.</p>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-head">
+          <span class="step-num">5</span>
+          <h4>Keyboard & All Ports <small> — 2 minutes</small></h4>
+        </div>
+        <div class="step-body">
+          <p>Test every single key. Dead keys are very common on used laptops. Pay extra attention to:</p>
+          <ul>
+            <li>E, R, T, Backspace, Enter, Shift, Spacebar</li>
+            <li>Function keys (brightness, volume, Wi-Fi toggle)</li>
+          </ul>
+          <p style="margin-top:8px;">Physically test every port by plugging something in:</p>
+          <ul>
+            <li>All USB-A ports</li>
+            <li>USB-C / Thunderbolt (test data + charging if supported)</li>
+            <li>HDMI / DisplayPort</li>
+            <li>3.5mm audio jack · SD card reader if present</li>
+          </ul>
+          <p class="step-note">→ Use the keyboard tester tool in Section 4 to catch keys that feel fine but fail to register.</p>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-head">
+          <span class="step-num">6</span>
+          <h4>Hinge, Body & Build Quality</h4>
+        </div>
+        <div class="step-body">
+          <p>Open and close the lid 5–6 times. Feel and listen for:</p>
+          <ul>
+            <li>Loose, wobbly, or grinding hinge movement</li>
+            <li>Screen that wobbles or bounces when fully open</li>
+            <li>Bent or cracked corners · missing screws · bottom panel gaps</li>
+            <li>Signs of repair: mismatched screw heads, uneven panel seams</li>
+          </ul>
+          <p class="step-note">Physical damage usually means the laptop was dropped. Internal damage (GPU, motherboard flex) may not show immediately — it tends to appear as random crashes weeks later.</p>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-head">
+          <span class="step-num">7</span>
+          <h4>Heat & Fan Noise <small> — 3–5 minutes</small></h4>
+        </div>
+        <div class="step-body">
+          <p>Stress-test briefly: open Chrome with 8–10 tabs + play 1080p YouTube + open Task Manager.</p>
+          <p style="margin-top:7px;"><strong>Warning signs:</strong></p>
+          <ul>
+            <li>Fan immediately blasts to maximum</li>
+            <li>Palm rest or bottom gets very hot to touch</li>
+            <li>CPU usage at 90–100% with nothing open</li>
+            <li>Noticeable lag or stutter during basic browsing</li>
+          </ul>
+          <p class="step-note">Normal laptops stay quiet and comfortably warm during light use. Excessive heat = clogged vents, dead thermal paste, or a failing fan — all expensive to fix.</p>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-head">
+          <span class="step-num">8</span>
+          <h4>RAM & Upgrade Potential <span class="tag tag-blue">Future-proof</span></h4>
+        </div>
+        <div class="step-body">
+          <ul>
+            <li><strong>8GB RAM</strong> — functional but tight in 2026. Chrome + Zoom + docs will feel sluggish with many tabs.</li>
+            <li><strong>16GB RAM</strong> — comfortable for everyday multitasking. Aim for this.</li>
+            <li>Ask: is it <strong>1×8GB</strong> (a free slot to add more) or <strong>2×4GB</strong> (both slots taken)?</li>
+            <li>Check if RAM is soldered (not upgradable at all) or SODIMM (swappable)</li>
+          </ul>
+          <p class="step-note">Many business-class laptops have 2 SODIMM slots. Buying an 8GB model with one free slot gives a cheap upgrade path later rather than replacing the whole machine.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- PASS / AVOID -->
+  <div class="card">
+    <div class="card-title">
+      <span class="icon">🎯</span>
+      Pass / Avoid Rules
+    </div>
+    <div class="verdict-grid">
+      <div class="verdict-card pass">
+        <h4>✅ Buy if all true</h4>
+        <ul>
+          <li>Battery health 70%+</li>
+          <li>Screen FHD (1920×1080), clean</li>
+          <li>SSD health = Good</li>
+          <li>All keyboard keys work</li>
+          <li>All ports functional</li>
+          <li>Hinge solid, no cracks or gaps</li>
+          <li>Temperature stays normal under load</li>
+          <li>16GB RAM or free slot to upgrade</li>
+          <li>Seller shows all reports willingly</li>
+        </ul>
+      </div>
+      <div class="verdict-card avoid">
+        <h4>❌ Walk away if any true</h4>
+        <ul>
+          <li>Battery below 60%</li>
+          <li>Screen is 1366×768 only</li>
+          <li>Any keyboard key fails</li>
+          <li>Fan screams / body overheats</li>
+          <li>Loose, cracked, or grinding hinge</li>
+          <li>SSD shows Caution or Bad</li>
+          <li>RAM soldered at 8GB, no upgrade path</li>
+          <li>Seller refuses battery or SSD check</li>
+          <li>Price seems too good to be true</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- ONLINE TOOLS -->
+  <div class="card">
+    <div class="card-title">
+      <span class="icon">🌐</span>
+      Online Test Tools
+      <span class="meta">Free · No install · Works in any browser</span>
+    </div>
+    <p style="font-size:13.5px;color:var(--muted);margin-bottom:2px;">Open these tabs at the shop. Everything runs entirely in the browser — no account, no download, no tracking.</p>
+
+    <div class="tool-section-label">All-in-One Hubs</div>
+    <div class="tool-list">
+      <div class="tool-row">
+        <span class="tool-icon">🛠️</span>
+        <div class="tool-info">
+          <div class="tool-name">HardwareTest.org <span class="tag tag-blue">Best Overall · 50+ Tests</span></div>
+          <div class="tool-desc">Dead pixels, keyboard, touchpad, speakers, mic, webcam, display refresh rate, CPU/RAM benchmark — all free, all in one place. No install, fully private.</div>
+          <div class="tool-url">hardwaretest.org</div>
+        </div>
+        <button class="open-btn" onclick="window.open('https://hardwaretest.org/','_blank')">↗ Open</button>
+      </div>
+      <div class="tool-row">
+        <span class="tool-icon">💻</span>
+        <div class="tool-info">
+          <div class="tool-name">LaptopAnalyzer.com <span class="tag tag-green">Built for Used Laptop Checks</span></div>
+          <div class="tool-desc">Designed specifically for checking used laptops before buying. Bundles dead pixel check, keyboard, webcam, mic, and speaker tests in one focused tool.</div>
+          <div class="tool-url">laptopanalyzer.com</div>
+        </div>
+        <button class="open-btn" onclick="window.open('https://laptopanalyzer.com/','_blank')">↗ Open</button>
+      </div>
+    </div>
+
+    <div class="tool-section-label">Screen & Display</div>
+    <div class="tool-list">
+      <div class="tool-row">
+        <span class="tool-icon">👁️</span>
+        <div class="tool-info">
+          <div class="tool-name">Dead Pixel Test</div>
+          <div class="tool-desc">Go fullscreen → cycle through solid colors (black, white, red, green, blue) to spot dead, stuck, or bright pixels. Simple and reliable.</div>
+          <div class="tool-url">deadpixeltest.org</div>
+        </div>
+        <button class="open-btn" onclick="window.open('https://www.deadpixeltest.org/','_blank')">↗ Open</button>
+      </div>
+      <div class="tool-row">
+        <span class="tool-icon">🎯</span>
+        <div class="tool-info">
+          <div class="tool-name">PixelCheckup — Monitor Suite</div>
+          <div class="tool-desc">More thorough screen testing: dead pixels, ghosting, color uniformity, OLED burn-in detection, brightness gradients.</div>
+          <div class="tool-url">pixelcheckup.com</div>
+        </div>
+        <button class="open-btn" onclick="window.open('https://pixelcheckup.com/en/','_blank')">↗ Open</button>
+      </div>
+      <div class="tool-row">
+        <span class="tool-icon">📐</span>
+        <div class="tool-info">
+          <div class="tool-name">TestUFO — Refresh Rate</div>
+          <div class="tool-desc">Detects actual display refresh rate (Hz) using frame timing. Confirms whether the screen runs at its rated 60Hz, 120Hz, etc. Let it run 30+ seconds for accuracy.</div>
+          <div class="tool-url">testufo.com/refreshrate</div>
+        </div>
+        <button class="open-btn" onclick="window.open('https://testufo.com/refreshrate','_blank')">↗ Open</button>
+      </div>
+    </div>
+
+    <div class="tool-section-label">Keyboard & Input</div>
+    <div class="tool-list">
+      <div class="tool-row">
+        <span class="tool-icon">⌨️</span>
+        <div class="tool-info">
+          <div class="tool-name">Keyboard Tester</div>
+          <div class="tool-desc">Press every key — the page highlights each one as it registers. Instantly reveals keys that feel normal but silently fail to send input.</div>
+          <div class="tool-url">keyboardtester.online</div>
+        </div>
+        <button class="open-btn" onclick="window.open('https://keyboardtester.online/','_blank')">↗ Open</button>
+      </div>
+    </div>
+
+    <div class="tool-section-label">Audio, Webcam & Mic</div>
+    <div class="tool-list">
+      <div class="tool-row">
+        <span class="tool-icon">🔊</span>
+        <div class="tool-info">
+          <div class="tool-name">Speaker Test</div>
+          <div class="tool-desc">Tests left and right speaker channels, sound clarity, and distortion using tone generators. Catches dead channels and buzzing speakers.</div>
+          <div class="tool-url">onlinemictest.com/sound-test</div>
+        </div>
+        <button class="open-btn" onclick="window.open('https://onlinemictest.com/sound-test/','_blank')">↗ Open</button>
+      </div>
+      <div class="tool-row">
+        <span class="tool-icon">🎥</span>
+        <div class="tool-info">
+          <div class="tool-name">Webcam Test</div>
+          <div class="tool-desc">Shows live camera feed, resolution, and frame rate. Confirms webcam activates correctly, image is clear, and focus works.</div>
+          <div class="tool-url">webcamtests.com</div>
+        </div>
+        <button class="open-btn" onclick="window.open('https://webcamtests.com/','_blank')">↗ Open</button>
+      </div>
+      <div class="tool-row">
+        <span class="tool-icon">🎙️</span>
+        <div class="tool-info">
+          <div class="tool-name">Mic Test</div>
+          <div class="tool-desc">Visualizes microphone input in real time. Confirms the built-in mic is active, picks up audio, and doesn't crackle or cut out.</div>
+          <div class="tool-url">onlinemictest.com/mic-test</div>
+        </div>
+        <button class="open-btn" onclick="window.open('https://onlinemictest.com/mic-test/','_blank')">↗ Open</button>
+      </div>
+    </div>
+
+    <div class="limit-box">
+      <strong>⚠️ Online tools have limits.</strong> They cannot check battery health, SSD health, or real hardware benchmarks. For those you still need:<br>
+      Battery → <code>powercfg /batteryreport</code> &nbsp;·&nbsp;
+      SSD → CrystalDiskInfo &nbsp;·&nbsp;
+      Specs → <code>msinfo32</code> / <code>dxdiag</code>
+    </div>
+  </div>
+
+  <!-- MINIMUM SPECS -->
+  <div class="card">
+    <div class="card-title">
+      <span class="icon">📊</span>
+      Minimum Target Specs
+      <span class="meta">Study · Office · Everyday use</span>
+    </div>
+    <div class="spec-grid">
+      <div class="spec-tile">
+        <span class="s-icon">⚙️</span>
+        <div class="s-val">8th Gen+</div>
+        <div class="s-lbl">Intel Core i5 or better</div>
+      </div>
+      <div class="spec-tile">
+        <span class="s-icon">🧠</span>
+        <div class="s-val">16 GB RAM</div>
+        <div class="s-lbl">Preferred (or upgradable)</div>
+      </div>
+      <div class="spec-tile">
+        <span class="s-icon">💾</span>
+        <div class="s-val">256 GB SSD</div>
+        <div class="s-lbl">Minimum storage</div>
+      </div>
+      <div class="spec-tile">
+        <span class="s-icon">🖥️</span>
+        <div class="s-val">1920×1080</div>
+        <div class="s-lbl">FHD IPS display</div>
+      </div>
+      <div class="spec-tile">
+        <span class="s-icon">🔋</span>
+        <div class="s-val">70%+ health</div>
+        <div class="s-lbl">Battery capacity</div>
+      </div>
+    </div>
+    <p style="margin-top:14px;font-size:13px;color:var(--muted);">
+      These targets cover Chrome + Zoom + Office + multitasking comfortably. For heavier workloads (video editing, virtual machines, development), push for 10th gen+ CPU, 32GB RAM, and a 512GB SSD.
+    </p>
+  </div>
+
+  <!-- NEGOTIATION -->
+  <div class="card">
+    <div class="card-title">
+      <span class="icon">💰</span>
+      Negotiation Strategy
+    </div>
+    <div class="nego-box">
+      <strong>Say this before agreeing on any price:</strong><br><br>
+      <em>"Show me the battery health report, SSD health in CrystalDiskInfo, and how many RAM slots are free — then we'll talk price."</em>
+      <br><br>
+      <strong>Use what you find as leverage:</strong><br>
+      Battery below 70% → deduct estimated replacement cost ($30–60)<br>
+      SSD has high power-on hours → ask for a discount buffer<br>
+      Only 8GB RAM with no free slot → lower price or skip<br>
+      No original charger included → deduct its cost<br>
+      Windows not activated → factor in a license fee<br><br>
+      <strong>Best time to negotiate: right after the battery report. Numbers don't lie and sellers know it.</strong>
+    </div>
+  </div>
+
+  <!-- WHATSAPP SHARE -->
+  <div class="card">
+    <div class="card-title">
+      <span class="icon">💬</span>
+      Share Test Links — WhatsApp / Telegram
+    </div>
+    <p style="font-size:13.5px;margin-bottom:6px;">Send this to yourself before heading to the shop. Open each link in the browser on the laptop you're testing.</p>
+    <div class="wa-box">
+      <pre id="waMsg">🧪 Laptop shop test links — open in browser on the laptop
+
+🛠️ All-in-one hub    → https://hardwaretest.org/
+👁️ Dead pixels       → https://www.deadpixeltest.org/
+📐 Refresh rate      → https://testufo.com/refreshrate
+⌨️ Keyboard test     → https://keyboardtester.online/
+🔊 Speaker test      → https://onlinemictest.com/sound-test
+🎥 Webcam test       → https://webcamtests.com/
+🎙️ Mic test          → https://onlinemictest.com/mic-test
+
+Also run on the laptop (Win+R):
+• powercfg /batteryreport  → battery health %
+• CrystalDiskInfo          → SSD health
+• msinfo32 / dxdiag        → verify all specs</pre>
+      <button class="wa-cp" id="waBtn" onclick="cpWa()">Copy</button>
+    </div>
+  </div>
+
+  <!-- CHECKLIST -->
+  <div class="card">
+    <div class="card-title">
+      <span class="icon">📋</span>
+      Full "At Shop" Checklist
+    </div>
+    <p style="font-size:13.5px;margin-bottom:4px;">Copy this to your notes app. Go through it item by item at the shop:</p>
+    <div class="checklist-box">
+      <pre id="clText">Used Laptop Quick Check — 2026
+══════════════════════════════════════
+
+BATTERY
+[ ] Run: powercfg /batteryreport
+[ ] Full Charge Capacity ÷ Design Capacity = ____%
+    80%+ = good  |  65–80% = negotiate  |  <60% = avoid
+
+STORAGE (CrystalDiskInfo)
+[ ] Health status = Good? ____________
+[ ] Power-On Hours noted: ____________
+
+SCREEN
+[ ] deadpixeltest.org → fullscreen → all colors clear?
+[ ] Check for yellow tint, backlight bleed at edges
+[ ] Confirm resolution (msinfo32): 1920×1080 target
+[ ] testufo.com/refreshrate → Hz reading: ______
+
+SPECS (msinfo32 + dxdiag)
+[ ] CPU model: ____________________________
+[ ] RAM: ____GB  (target 16GB)
+[ ] SSD size: ____GB
+[ ] Windows activated? Yes / No
+
+KEYBOARD & PORTS
+[ ] keyboardtester.online → all keys pass? Yes / No
+[ ] All USB-A ports (plug in a drive to each)
+[ ] USB-C / Thunderbolt working?
+[ ] HDMI port working?
+[ ] 3.5mm audio jack working?
+[ ] webcamtests.com → webcam clear? Yes / No
+[ ] onlinemictest.com → speaker & mic working? Yes / No
+
+PHYSICAL
+[ ] Hinge: open/close 5× → solid, no wobble? Yes / No
+[ ] Body: cracks / bends / missing screws? Yes / No
+[ ] 1080p YouTube × 5 min → fan ok? Temp ok? Yes / No
+
+RAM UPGRADE
+[ ] RAM soldered or SODIMM slots?
+[ ] Free slot available? Yes / No
+
+══════════════════════════════════════
+Battery 70%+ · FHD screen · SSD Good · 16GB RAM</pre>
+      <button class="cp-btn cl-cp" id="clBtn" onclick="cpCl()">Copy</button>
+    </div>
+  </div>
+
+  <div class="footer">
+    Used Laptop Buying Guide · 2026 · All online tools verified free &amp; working
+  </div>
+
+</div>
+
+<script>
+  function cp(btn, text) {
+    navigator.clipboard.writeText(text).then(() => {
+      btn.textContent = '✓ Done';
+      btn.classList.add('ok');
+      setTimeout(() => { btn.textContent = 'Copy'; btn.classList.remove('ok'); }, 2200);
+    });
+  }
+  function cpWa() {
+    const text = document.getElementById('waMsg').textContent;
+    const btn  = document.getElementById('waBtn');
+    navigator.clipboard.writeText(text).then(() => {
+      btn.textContent = '✓ Copied!';
+      btn.classList.add('ok');
+      setTimeout(() => { btn.textContent = 'Copy'; btn.classList.remove('ok'); }, 2500);
+    });
+  }
+  function cpCl() {
+    const text = document.getElementById('clText').textContent;
+    const btn  = document.getElementById('clBtn');
+    navigator.clipboard.writeText(text).then(() => {
+      btn.textContent = '✓ Done';
+      btn.classList.add('ok');
+      setTimeout(() => { btn.textContent = 'Copy'; btn.classList.remove('ok'); }, 2500);
+    });
+  }
+</script>
+</body>
+</html>
